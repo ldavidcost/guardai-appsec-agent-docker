@@ -1,0 +1,11 @@
+﻿services:
+  guardai_agent:
+    build:
+      context: ../..
+      dockerfile: lab/docker/Dockerfile
+    container_name: guardai_agent_lab
+    working_dir: /app
+    stdin_open: true
+    tty: true
+    environment:
+      HERMES_MODEL: "gemini-3.5-flash-lite"
